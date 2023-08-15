@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Linear Regression",
+    "r2": 0.8971,
+    "rmse": 32683.49,
+    "mae": 25605.77
+  },
+  {
+    "model": "Ridge Regression",
+    "r2": 0.8971,
+    "rmse": 32683.61,
+    "mae": 25606.4
+  },
+  {
+    "model": "Lasso Regression",
+    "r2": 0.8971,
+    "rmse": 32683.46,
+    "mae": 25605.75
+  },
+  {
+    "model": "XGBoost",
+    "r2": 0.9128,
+    "rmse": 30089.64,
+    "mae": 23872.86
+  }
+]
